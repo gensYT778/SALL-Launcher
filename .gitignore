@@ -1,0 +1,10 @@
+# Binary releases belong in GitHub Releases, not in the repository
+*.apk
+*.aab
+
+# Local secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
