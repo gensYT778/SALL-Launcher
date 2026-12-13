@@ -77,13 +77,13 @@ instead.
   Snapshot, Fabric, Forge), real profile rows with loader/runtime/renderer metadata,
   selection and **+ New instance**. The dashboard's centered version picker remains
   available for quick switching.
-- Mods: Modrinth, Resource Packs, CurseForge and Installed tabs. Modrinth search
+- Mods: Modrinth, Resource Packs, Modpacks and Installed tabs. Modrinth search
   opens a file-version picker, then an instance picker; incompatible instances are
   labelled and can still be chosen with **Install anyway** instead of being blocked.
   The chosen primary file is downloaded with SHA-1 verification into the selected
   instance's `mods` folder, while resource packs go to `resourcepacks`. Installed
-  content can be enabled, disabled or deleted. CurseForge embeds the upstream
-  modpack browser, and each modpack gets a unique instance folder.
+  content can be enabled, disabled or deleted. The Modpacks tab embeds the
+  upstream modpack browser, and each modpack gets a unique instance folder.
 - Settings: quick SALL overview with renderer chips, Java runtime, RAM, resolution,
   controls, gyro and haptic toggles, plus **All settings** for the complete upstream
   preference tree, and shortcuts into the full Java and control editor screens.
@@ -104,8 +104,8 @@ were therefore **not exercised at runtime**:
   VirGL / Freedreno / Panfrost / MobileGlues renderers.
 - Custom controls, terminal, file manager.
 - Modrinth search, version/instance selection and automatic `mods` folder install.
-- CurseForge modpack search (the build's CurseForge API key is empty, matching the
-  base configuration).
+- Modpack search (the build's CurseForge API key is empty, so only the Modrinth
+  catalogue is reachable).
 
 Static checks, resource linking, compilation and APK metadata/signature validation
 all pass. Runtime behavior should be validated on an arm64 Android device before
