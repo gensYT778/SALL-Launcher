@@ -85,12 +85,12 @@ dari pihak ketiga yang tidak mencantumkan checksum.
 | Versi | `1.0.0-beta` |
 | Android | 8.0+ (API 26) |
 | Arsitektur | `arm64-v8a` |
-| Ukuran | ±183,75 MiB |
+| Ukuran | ±183,76 MiB |
 
 Cocokkan checksum sebelum memasang:
 
 ```text
-32AC25B5A4BF76C9ECA8921F40E37E97DC7F9D0731FFECE302DBA6332A33B5EC
+522AD930BEE3D8EDAF4ECC5EDAC61955ACA3616863BE0EEF8C10A1C9A95B1CD3
 ```
 
 ## Dari Mana APK Ini?

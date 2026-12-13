@@ -1,14 +1,14 @@
 # SALL Launcher — Build Report
 
-- Build date: 2026-12-12
+- Build date: 2026-12-13
 - Application: SALL Launcher
 - Package: `id.sall.launcher`
 - Version: `1.0.0-beta` (versionCode `1000000`)
 - ABI: `arm64-v8a`
 - minSdk 26 / targetSdk 28 / compileSdk 35
 - APK: `SALL-Launcher-1.0.0-beta-arm64-v8a.apk`
-- APK size: 192,674,146 bytes (about 183.75 MiB)
-- SHA-256: `32AC25B5A4BF76C9ECA8921F40E37E97DC7F9D0731FFECE302DBA6332A33B5EC`
+- APK size: 192,690,370 bytes (about 183.76 MiB)
+- SHA-256: `522AD930BEE3D8EDAF4ECC5EDAC61955ACA3616863BE0EEF8C10A1C9A95B1CD3`
 - ZIP entries: 998
 
 ## Base and build environment
@@ -77,11 +77,13 @@ instead.
   Snapshot, Fabric, Forge), real profile rows with loader/runtime/renderer metadata,
   selection and **+ New instance**. The dashboard's centered version picker remains
   available for quick switching.
-- Mods: Modrinth, CurseForge and Installed tabs. Modrinth search opens a file-version
-  picker, then an instance picker filtered for compatibility; the chosen primary file
-  is downloaded with SHA-1 verification into the instance's `mods` folder and
-  installed through the normal launcher progress UI. Installed jars can be enabled,
-  disabled or deleted. CurseForge embeds the upstream modpack browser.
+- Mods: Modrinth, Resource Packs, CurseForge and Installed tabs. Modrinth search
+  opens a file-version picker, then an instance picker; incompatible instances are
+  labelled and can still be chosen with **Install anyway** instead of being blocked.
+  The chosen primary file is downloaded with SHA-1 verification into the selected
+  instance's `mods` folder, while resource packs go to `resourcepacks`. Installed
+  content can be enabled, disabled or deleted. CurseForge embeds the upstream
+  modpack browser, and each modpack gets a unique instance folder.
 - Settings: quick SALL overview with renderer chips, Java runtime, RAM, resolution,
   controls, gyro and haptic toggles, plus **All settings** for the complete upstream
   preference tree, and shortcuts into the full Java and control editor screens.
@@ -118,9 +120,11 @@ this fork.
 
 ## Fork-specific changes
 
-See `FORK-NOTICE.md`. The most important behavioral change: the upstream Glow Worm
-self-updater is disabled and its settings row removed, because it would download
-and try to install upstream Pojav Glow Worm APKs over this fork.
+See `FORK-NOTICE.md`. The most important behavioral changes are the upstream Glow
+Worm self-updater being disabled (it would download and install upstream APKs over
+this fork), per-profile instance directories below `custom_instances/`, and mod,
+resource-pack and modpack installation that targets the selected instance instead
+of the shared `.minecraft` folder.
 
 ## Not shipped
 
