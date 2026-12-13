@@ -55,8 +55,8 @@ terminal, file manager, dan peluncuran game.
 | :--- | :--- |
 | **Dashboard** | Profil aktif, versi Minecraft, mod loader, Java, renderer, storage, dan tombol Play dalam satu layar. |
 | **Versions** | Filter Release/Snapshot/Fabric/Forge, daftar profil nyata, pemilihan instance, dan tombol **+ New instance**. |
-| **Mods** | Tab **Modrinth**, **CurseForge**, dan **Installed** dalam satu halaman. |
-| **Instal mod ala Zalith** | Pilih versi file → pilih instance → file diunduh, diverifikasi SHA-1, lalu masuk ke folder `mods` instance tersebut. |
+| **Mods** | Tab **Modrinth**, **Resource Packs**, **CurseForge**, dan **Installed** dalam satu halaman. |
+| **Instal mod ala Zalith** | Pilih versi file → pilih instance → file diunduh, diverifikasi SHA-1, lalu masuk ke folder `mods` atau `resourcepacks` instance tersebut. |
 | **Modpack** | Browser modpack upstream tetap tersedia lewat tab CurseForge. |
 | **Quick Settings** | Renderer, Java, RAM, resolusi, kontrol, gyro, dan haptic dalam satu ringkasan. Ada tombol **All settings** untuk pengaturan lengkap. |
 | **Tampilan konsisten** | Sidebar, top bar, dialog, login, profile editor, file manager, dan control import memakai bahasa visual SALL yang sama. |
